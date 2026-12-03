@@ -3,327 +3,143 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Kesapuri Sai Kumar - Software Engineer, Motor Drives & Power Control at Texas Instruments. Masters in Electrical Engineering, IISc Bengaluru.">
-  <title>Kesapuri Sai Kumar | Motor Drives &amp; Power Electronics</title>
+  <title>Sai Kumar Kesapuri | Motor Drives &amp; Power Electronics Engineer</title>
+  <meta name="description" content="Sai Kumar Kesapuri - engineer at Texas Instruments building motor control and power conversion solutions. M.Tech, IISc Bengaluru.">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
 </head>
 <body>
 
-<nav>
-  <div class="container">
-    <a class="brand" href="#top">Sai Kumar</a>
-    <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#research">Research</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
-</nav>
-
-<header class="hero" id="top">
-  <div class="container">
-    <h1>Kesapuri Sai Kumar</h1>
-    <div class="role">Software Engineer &ndash; Motor Drives &amp; Power Control</div>
-    <p>
-      I develop motor control and power electronics solutions at Texas Instruments, Bengaluru.
-      I hold a Master's in Electrical Engineering from the Indian Institute of Science.
-    </p>
-    <div class="links">
-      <a class="btn" href="#contact">Get in touch</a>
-      <a class="btn outline" href="https://www.linkedin.com/in/saikumar-kesapuri/" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html"><span class="logo-mark">SK</span> Sai Kumar</a>
+    <nav id="site-nav" aria-label="Main">
+      <a class="active" href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="experience.html">Experience</a>
+      <a href="projects.html">Projects</a>
+      <a href="skills.html">Skills</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="theme-btn" aria-label="Toggle dark mode">&#9680;</button>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
   </div>
 </header>
 
-<section id="about">
-  <div class="container">
-    <h2>About</h2>
-    <p>
-      I work on scalable motor control software across PMSM, BLDC, stepper and brushed DC motors,
-      and on control, protection and diagnostic algorithms for power conversion. My Master's thesis
-      focused on high-efficiency DC&ndash;DC resonant converters for server power applications.
-      I'm based in Bengaluru, India.
-    </p>
-  </div>
-</section>
-
-<section id="experience" class="alt">
-  <div class="container">
-    <h2>Experience</h2>
-
-    <div class="entry card">
-      <div class="entry-header">
-        <div>
-          <h3>Software Engineer &ndash; Motor Drives &amp; Power Control</h3>
-          <div class="sub">Texas Instruments India, Bengaluru</div>
-        </div>
-        <div class="date">Aug 2025 &ndash; Present</div>
-      </div>
-      <ul>
-        <li><strong class="label">Motor Control:</strong> Developed scalable motor control solutions across PMSM, BLDC, Stepper and BDC motors.
-          <ul>
-            <li><strong class="label">Control algorithms:</strong> Sensored/sensorless FOC, trapezoidal control, microstepping, four-quadrant control, DTC, MTPA, flux weakening.</li>
-            <li><strong class="label">Sensorless techniques:</strong> SMO, PLL-based position estimation, HFI, back-EMF sensing, initial position detection, parameter estimation, stall detection.</li>
-            <li><strong class="label">Startup methods:</strong> Rotor alignment, V/F, I-F startup and closed-loop transition.</li>
-            <li><strong class="label">Sensor interfaces:</strong> Hall sensors, incremental and absolute encoders.</li>
-            <li><strong class="label">MCU platforms:</strong> M0 and M33 core-based MCUs.</li>
-            <li><strong class="label">Software:</strong> Scalable and modular motor control software, HAL and driver abstraction.</li>
-            <li><strong class="label">Patent:</strong> Method of Position Control for BLDC/PMSM and Stepper Motor Drives (yet to be submitted).</li>
-          </ul>
-        </li>
-        <li><strong class="label">Power Electronics &amp; Systems:</strong> Developed control, protection and diagnostic algorithms for power conversion applications.
-          <ul>
-            <li><strong class="label">DC-DC converter control:</strong> Designed and analyzed VMC, PCMC, ACMC, hysteretic and constant-on-time control for Buck and Boost converters.</li>
-            <li><strong class="label">Linear solenoid control:</strong> Implemented average current mode control with parameter estimation and robust diagnostics for server liquid-cooling architectures.</li>
-            <li><strong class="label">Protection &amp; diagnostics:</strong> GFCI fault detection compliant with UL 943, covering ground fault, ground-neutral fault, miswire, UV/OV/OC, self-test, real-time monitoring and trip logic.</li>
-          </ul>
-        </li>
-      </ul>
-    </div>
-
-    <div class="entry card">
-      <div class="entry-header">
-        <div>
-          <h3>Software Engineering Intern &ndash; Motor Drives</h3>
-          <div class="sub">Texas Instruments India, Bengaluru</div>
-        </div>
-        <div class="date">May 2024 &ndash; Jul 2024</div>
-      </div>
-      <ul>
-        <li>Developed a robust startup algorithm to detect initial rotor direction and angle in PMSM motors, where sensorless commutation is impossible at standstill, before transitioning to closed-loop control.</li>
-      </ul>
-    </div>
-
-    <div class="entry card">
-      <div class="entry-header">
-        <div>
-          <h3>Subject Matter Expert</h3>
-          <div class="sub">Bartleby Technologies, Remote</div>
-        </div>
-        <div class="date">Aug 2022 &ndash; Apr 2024</div>
-      </div>
-      <ul>
-        <li>Solved over 1000 electrical engineering questions from students, with clear and accurate explanations.</li>
-        <li>Contributed to quality assurance to keep content standards high.</li>
-      </ul>
-    </div>
-
-    <div class="entry card">
-      <div class="entry-header">
-        <div>
-          <h3>Academic Intern</h3>
-          <div class="sub">Andhra Pradesh Eastern Power Distribution Company, Visakhapatnam</div>
-        </div>
-        <div class="date">May 2018 &ndash; Nov 2018</div>
-      </div>
-      <ul>
-        <li>Installed energy meters following established safety protocols.</li>
-        <li>Processed consumer complaints and billing cases with accurate documentation and timely resolution.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="research">
-  <div class="container">
-    <h2>Research &amp; Thesis</h2>
-    <div class="entry card">
-      <div class="entry-header">
-        <div>
-          <h3>Design of DC&ndash;DC Resonant Converters for Server Applications</h3>
-          <div class="sub">Master's Thesis, Indian Institute of Science, Bengaluru</div>
-        </div>
-        <div class="date">Jan 2024 &ndash; Aug 2025</div>
-      </div>
-      <ul>
-        <li><strong class="label">Objective:</strong> Proposed a novel LLC to Multi-Phase Buck/TLVR architecture in which the variable-frequency LLC stage regulates the input voltage, so the hard-switched Buck/TLVR operates at a nearly constant input voltage with simpler, more efficient operation.</li>
-        <li><strong class="label">Analysis:</strong> Advanced from FHA-based analysis to exact time-domain modeling for high-accuracy HBSRC and LLC design.</li>
-        <li><strong class="label">Modeling &amp; simulation:</strong> Validated all 11 operating modes of the LLC converter in CCM and DCM, reconciling exact equations with simulation.</li>
-        <li>Developed a design methodology for high-efficiency resonant converters for server power.</li>
-        <li><strong class="label">Hardware:</strong> Built and prototyped 12&ndash;120 W HBSRC and LLC converters (48 V&ndash;12 V), from Litz wire magnetics and PCB design to experimental validation.</li>
-        <li>Developed a resonant-capacitor-based synchronous rectification algorithm.</li>
-        <li><strong class="label">Performance:</strong> 96% peak efficiency at switching frequencies of 666&ndash;1333 kHz.</li>
-        <li><strong class="label">Tools:</strong> PLECS, Simplis &amp; MDM, MATLAB, Altium Designer, Xilinx Vivado, Inkscape.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="projects" class="alt">
-  <div class="container">
-    <h2>Academic Projects</h2>
-
-    <div class="entry card">
-      <div class="entry-header">
-        <div>
-          <h3>Design and Implementation of Buck &amp; Boost Converter Topologies</h3>
-          <div class="sub">Power Electronics Laboratory, IISc Bengaluru</div>
-        </div>
-        <div class="date">Aug 2023 &ndash; Oct 2023</div>
-      </div>
-      <ul>
-        <li>Prototyped Buck (15 V to 6 V) and Boost (10 V to 20 V) converters with &le;1% peak-to-peak output ripple.</li>
-        <li>Designed a 200 &micro;H inductor and estimated switching losses to select a heat sink.</li>
-        <li>Performed average and small-signal modeling of the Boost converter to design the closed loop.</li>
-        <li>Integrated a linear regulator as the Boost converter's input stage for stable operation.</li>
-        <li><strong class="label">Tools:</strong> PLECS, FEMM, MATLAB/Simulink.</li>
-      </ul>
-    </div>
-
-    <div class="entry card">
-      <div class="entry-header">
-        <div>
-          <h3>Design and Implementation of a Linear Power Supply</h3>
-          <div class="sub">Power Electronics Laboratory, IISc Bengaluru</div>
-        </div>
-        <div class="date">Sep 2023</div>
-      </div>
-      <ul>
-        <li>Designed a 15 V to 10 V linear regulator using a Darlington pair.</li>
-        <li>Implemented foldback current limiting for short-circuit protection.</li>
-        <li><strong class="label">Tools:</strong> PLECS.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="education">
-  <div class="container">
-    <h2>Education</h2>
-
-    <div class="entry">
-      <div class="entry-header">
-        <div>
-          <h3>Indian Institute of Science, Bengaluru</h3>
-          <div class="sub">Masters in Electrical Engineering &middot; CGPA 8.6/10</div>
-        </div>
-        <div class="date">2023 &ndash; 2025</div>
-      </div>
-      <p class="sub">Advisor: <a href="https://ee.iisc.ac.in/vinod-john/" target="_blank" rel="noopener">Prof. Vinod John</a>,
-        Co-Advisor: <a href="https://iitk.ac.in/utsab-kundu" target="_blank" rel="noopener">Prof. Utsab Kundu</a></p>
-    </div>
-
-    <div class="entry">
-      <div class="entry-header">
-        <div>
-          <h3>Andhra University College of Engineering, Visakhapatnam</h3>
-          <div class="sub">Bachelors in Electrical and Electronics Engineering &middot; CGPA 8.58/10</div>
-        </div>
-        <div class="date">2019 &ndash; 2022</div>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="entry-header">
-        <div>
-          <h3>Andhra Polytechnic, Kakinada</h3>
-          <div class="sub">Diploma in Electrical and Electronics Engineering &middot; 91.63%</div>
-        </div>
-        <div class="date">2016 &ndash; 2019</div>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="entry-header">
-        <div>
-          <h3>Zilla Parishad High School, P.L.Puram</h3>
-          <div class="sub">Secondary Education &middot; CGPA 9.5/10</div>
-        </div>
-        <div class="date">2016</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="skills" class="alt">
-  <div class="container">
-    <h2>Technical Skills</h2>
-    <div class="skills">
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
       <div>
-        <h3>Languages</h3>
-        <div class="tags"><span>Embedded C</span><span>Verilog</span></div>
+        <span class="eyebrow">Hello, I'm</span>
+        <h1><span class="grad">Sai Kumar</span> Kesapuri</h1>
+        <p class="role">Software Engineer, Motor Drives &amp; Power Control</p>
+        <p class="lead">
+          I make motors spin smoothly and power converters run efficiently. At Texas Instruments I
+          write the control software that sits between silicon and real-world machines, from
+          tiny stepper drives to server power systems.
+        </p>
+        <div class="btn-row">
+          <a class="btn" href="projects.html">See my work</a>
+          <a class="btn ghost" href="contact.html">Get in touch</a>
+        </div>
       </div>
-      <div>
-        <h3>Embedded / FPGA / Software</h3>
-        <div class="tags"><span>CCS</span><span>VS Code</span><span>Git</span><span>Xilinx Vivado</span></div>
+
+      <aside class="hero-card" aria-label="Quick facts">
+        <h3>At a glance</h3>
+        <div class="fact"><div class="ico">&#127970;</div><div><strong>Texas Instruments</strong><span>Bengaluru, India &middot; since Aug 2025</span></div></div>
+        <div class="fact"><div class="ico">&#127891;</div><div><strong>M.Tech, Electrical Engineering</strong><span>Indian Institute of Science</span></div></div>
+        <div class="fact"><div class="ico">&#9889;</div><div><strong>Focus</strong><span>Motor control &middot; DC-DC converters &middot; Embedded C</span></div></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="soft">
+    <div class="container">
+      <div class="stats">
+        <div class="stat reveal"><b>4</b><span>Motor types controlled<br>(PMSM, BLDC, Stepper, BDC)</span></div>
+        <div class="stat reveal"><b>96%</b><span>Peak efficiency of my thesis<br>resonant converter</span></div>
+        <div class="stat reveal"><b>1.33 MHz</b><span>Top switching frequency<br>in the hardware prototype</span></div>
+        <div class="stat reveal"><b>1000+</b><span>Engineering questions<br>answered as an expert</span></div>
       </div>
-      <div>
-        <h3>Simulation</h3>
-        <div class="tags"><span>MATLAB/Simulink</span><span>LTSpice</span><span>PLECS</span><span>Simplis</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">What I do</span>
+        <h2>Where control theory meets real hardware</h2>
+        <p>My work spans three connected areas, all focused on making power systems efficient, reliable and easy for others to build on.</p>
       </div>
-      <div>
-        <h3>PCB Design</h3>
-        <div class="tags"><span>Altium Designer</span><span>KiCad</span></div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="icon">&#9881;&#65039;</div>
+          <h3>Motor Control</h3>
+          <p>Field-oriented control, trapezoidal drive and microstepping for several motor families, with and without position sensors.</p>
+          <div class="tag-list"><span class="tag">FOC</span><span class="tag">Sensorless</span><span class="tag">Stepper</span></div>
+        </article>
+        <article class="card reveal">
+          <div class="icon">&#128267;</div>
+          <h3>Power Conversion</h3>
+          <p>Control loops, diagnostics and protection for DC-DC converters and solenoid drivers, plus resonant converter research.</p>
+          <div class="tag-list"><span class="tag">Buck / Boost</span><span class="tag">LLC</span><span class="tag">GFCI</span></div>
+        </article>
+        <article class="card reveal">
+          <div class="icon">&#128187;</div>
+          <h3>Embedded Software</h3>
+          <p>Modular, portable C firmware with clean hardware abstraction, built to be reused across products and microcontrollers.</p>
+          <div class="tag-list"><span class="tag">Embedded C</span><span class="tag">HAL</span><span class="tag">M0 / M33</span></div>
+        </article>
       </div>
-      <div>
-        <h3>Magnetics</h3>
-        <div class="tags"><span>FEMM</span><span>Simplis MDM</span></div>
+    </div>
+  </section>
+
+  <section class="soft">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Featured work</span>
+        <h2>Master's thesis: smarter power for servers</h2>
       </div>
-      <div>
-        <h3>Documentation</h3>
-        <div class="tags"><span>Inkscape</span><span>LaTeX</span></div>
+      <div class="feature reveal">
+        <div>
+          <h3>A new way to step 48&nbsp;V down for data-center loads</h3>
+          <p style="color:var(--muted);margin-top:12px">
+            I proposed pairing a variable-frequency LLC resonant converter with a multi-phase
+            Buck/TLVR stage. The LLC handles voltage regulation, so the Buck stage sees an almost
+            constant input and can run simpler and more efficiently. I modeled it, built it, and measured it on the bench.
+          </p>
+          <div class="btn-row"><a class="btn" href="projects.html">Read the full story</a></div>
+        </div>
+        <div class="metrics">
+          <div class="metric"><b>96%</b><span>Peak efficiency</span></div>
+          <div class="metric"><b>12-120 W</b><span>Prototype range</span></div>
+          <div class="metric"><b>48 V &rarr; 12 V</b><span>Conversion</span></div>
+          <div class="metric"><b>11</b><span>Modes validated</span></div>
+        </div>
       </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container" style="text-align:center">
+      <span class="eyebrow">Let's talk</span>
+      <h2>Interested in motor drives or power electronics?</h2>
+      <p class="lead" style="margin:14px auto 0">I'm always happy to chat about control, converters and embedded design.</p>
+      <div class="btn-row" style="justify-content:center">
+        <a class="btn" href="contact.html">Contact me</a>
+        <a class="btn ghost" href="experience.html">View experience</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <p>&copy; 2026 Sai Kumar Kesapuri. Bengaluru, India.</p>
+    <div class="footer-links">
+      <a href="about.html">About</a><a href="experience.html">Experience</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a>
     </div>
   </div>
-</section>
-
-<section id="responsibility">
-  <div class="container">
-    <h2>Positions of Responsibility</h2>
-    <div class="entry">
-      <div class="entry-header"><div><strong>Teaching Assistant</strong>, Embedded System Design for Power Applications Lab</div><div class="date">Jan 2025 &ndash; May 2025</div></div>
-    </div>
-    <div class="entry">
-      <div class="entry-header"><div><strong>Student Safety Incharge</strong>, Power Electronics Lab - 1</div><div class="date">Dec 2024 &ndash; Jun 2025</div></div>
-    </div>
-    <div class="entry">
-      <div class="entry-header"><div><strong>Teaching Assistant</strong>, Power Electronics Lab</div><div class="date">Aug 2024 &ndash; Dec 2024</div></div>
-    </div>
-    <div class="entry">
-      <div class="entry-header"><div><strong>Placement Coordinator</strong>, OCCAP IISc</div><div class="date">Jan 2024 &ndash; Aug 2024</div></div>
-    </div>
-    <div class="entry">
-      <div class="entry-header"><div><strong>Placement Coordinator</strong>, TPO Andhra University</div><div class="date">Oct 2021 &ndash; Apr 2022</div></div>
-    </div>
-  </div>
-</section>
-
-<section id="achievements" class="alt">
-  <div class="container">
-    <h2>Achievements</h2>
-    <div class="entry">
-      <div class="entry-header"><div>Secured <strong>Category Rank 1</strong> in <strong>AP ECET</strong> and <strong>Category Rank 3</strong> in <strong>TS ECET</strong></div><div class="date">2019</div></div>
-    </div>
-    <div class="entry">
-      <div class="entry-header"><div>Secured <strong>Rank 31</strong> in <strong>NMMS</strong>; awarded <strong>Merit Scholarship</strong></div><div class="date">2014 &ndash; 2016</div></div>
-    </div>
-    <div class="entry">
-      <div class="entry-header"><div>Awarded <strong>Gold Medal</strong> at the <strong>Southern India Science Fair</strong>, Haveli</div><div class="date">2012</div></div>
-    </div>
-    <div class="entry">
-      <div class="entry-header"><div>Awarded <strong>Merit Scholarship</strong> by the <strong>North South Foundation</strong></div><div class="date">2019 &ndash; 2022</div></div>
-    </div>
-    <div class="entry">
-      <div class="entry-header"><div>Awarded <strong>Merit Scholarship</strong> by <strong>ACE Engineering Academy</strong></div><div class="date">2019</div></div>
-    </div>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="container contact">
-    <h2>Contact</h2>
-    <p>Bengaluru, India</p>
-    <p>Email: <a href="mailto:saikumarkesapuri@gmail.com">saikumarkesapuri@gmail.com</a></p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/saikumar-kesapuri/" target="_blank" rel="noopener">linkedin.com/in/saikumar-kesapuri</a></p>
-  </div>
-</section>
-
-<footer>
-  <div class="container">&copy; 2026 Kesapuri Sai Kumar</div>
 </footer>
 
 </body>

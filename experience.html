@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experience | Sai Kumar Kesapuri</title>
+  <meta name="description" content="Professional experience of Sai Kumar Kesapuri at Texas Instruments and earlier roles.">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html"><span class="logo-mark">SK</span> Sai Kumar</a>
+    <nav id="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a class="active" href="experience.html">Experience</a>
+      <a href="projects.html">Projects</a>
+      <a href="skills.html">Skills</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="theme-btn" aria-label="Toggle dark mode">&#9680;</button>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Experience</span>
+      <h1>Building control software for real machines</h1>
+      <p>Where I've worked, what I built, and what I learned along the way.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="timeline">
+
+        <div class="t-item reveal">
+          <div class="t-date">Aug 2025 &ndash; Present</div>
+          <h3>Software Engineer, Motor Drives &amp; Power Control</h3>
+          <div class="t-org">Texas Instruments India &middot; Bengaluru</div>
+          <div class="t-body">
+            <h4>Motor control</h4>
+            <p>I build scalable motor control solutions covering PMSM, BLDC, stepper and brushed DC motors on Arm Cortex-M0 and M33 microcontrollers. The goal is firmware that is modular and portable, with clean hardware and driver abstraction so one design serves many products.</p>
+            <ul>
+              <li><strong>Algorithms:</strong> sensored and sensorless FOC, trapezoidal control, microstepping, four-quadrant operation, DTC, MTPA and flux weakening.</li>
+              <li><strong>Sensorless techniques:</strong> sliding-mode observers, PLL-based position estimation, high-frequency injection, back-EMF sensing, initial position detection, parameter estimation and stall detection.</li>
+              <li><strong>Startup:</strong> rotor alignment, V/F and I-F startup, and smooth hand-off to closed loop.</li>
+              <li><strong>Feedback:</strong> Hall sensors, plus incremental and absolute encoders.</li>
+            </ul>
+            <h4>Power electronics &amp; systems</h4>
+            <ul>
+              <li><strong>DC-DC control:</strong> designed and analyzed voltage-mode, peak and average current-mode, hysteretic and constant-on-time control for Buck and Boost converters.</li>
+              <li><strong>Solenoid drive:</strong> average current-mode control for linear solenoids, with parameter estimation and diagnostics aimed at reliability in server liquid-cooling systems.</li>
+              <li><strong>GFCI protection:</strong> fault detection and trip logic aligned with UL 943, covering ground and ground-neutral faults, miswires, under/over-voltage, over-current and self-test.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="t-item reveal">
+          <div class="t-date">May &ndash; Jul 2024</div>
+          <h3>Software Engineering Intern, Motor Drives</h3>
+          <div class="t-org">Texas Instruments India &middot; Bengaluru</div>
+          <div class="t-body">
+            <p>A PMSM cannot be commutated sensorlessly at standstill, because there is no back-EMF to read. I developed a startup algorithm that detects the rotor's direction and angle first, then hands over cleanly to closed-loop control.</p>
+          </div>
+        </div>
+
+        <div class="t-item reveal">
+          <div class="t-date">Aug 2022 &ndash; Apr 2024</div>
+          <h3>Subject Matter Expert</h3>
+          <div class="t-org">Bartleby Technologies &middot; Remote</div>
+          <div class="t-body">
+            <p>Worked through more than 1,000 electrical engineering questions from students, writing clear, accurate explanations, and helped with quality assurance on other experts' content. It was a good way to learn how to explain hard ideas simply.</p>
+          </div>
+        </div>
+
+        <div class="t-item reveal">
+          <div class="t-date">May &ndash; Nov 2018</div>
+          <h3>Academic Intern</h3>
+          <div class="t-org">Andhra Pradesh Eastern Power Distribution Company &middot; Visakhapatnam</div>
+          <div class="t-body">
+            <p>Installed energy meters following safety procedures, and handled consumer complaints and billing cases with careful documentation. My first hands-on exposure to the power grid.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <p>&copy; 2026 Sai Kumar Kesapuri. Bengaluru, India.</p>
+    <div class="footer-links">
+      <a href="about.html">About</a><a href="experience.html">Experience</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
