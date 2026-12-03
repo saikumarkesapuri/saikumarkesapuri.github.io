@@ -120,6 +120,13 @@ p + p { margin-top: 1em; }
 }
 .hero .role { font-size: 1.2rem; color: var(--muted); margin: 14px 0 18px; font-weight: 500; }
 
+.photo-wrap { display: flex; justify-content: center; }
+.profile-photo {
+  width: 100%; max-width: 380px; height: auto; aspect-ratio: 3 / 4; object-fit: cover;
+  border-radius: 24px; border: 1px solid var(--border);
+  box-shadow: 0 20px 50px rgba(16, 24, 40, .22);
+}
+
 .hero-card {
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
   padding: 28px; box-shadow: var(--shadow);
