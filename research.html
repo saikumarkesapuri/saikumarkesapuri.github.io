@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research | Sai Kumar Kesapuri</title>
+  <meta name="description" content="Research by Sai Kumar Kesapuri: publications, patents, master's thesis on resonant converters, and academic projects.">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html"><span class="logo-mark">SK</span> Sai Kumar</a>
+    <nav id="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="experience.html">Experience</a>
+      <a class="active" href="research.html">Research</a>
+      <a href="skills.html">Skills</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="theme-btn" aria-label="Toggle dark mode">&#9680;</button>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Research</span>
+      <h1>From equations to working hardware</h1>
+      <p>Publications, patents, my master's thesis and academic projects, each taken from analysis and simulation through to a built and measured prototype.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="grid-2" style="align-items:start">
+        <div class="reveal">
+          <span class="eyebrow">Publications</span>
+          <h2 style="margin-bottom:20px">Journal &amp; conference papers</h2>
+          <div class="card">
+            <p>No publications to list yet. Papers from my thesis work will appear here.</p>
+          </div>
+        </div>
+        <div class="reveal">
+          <span class="eyebrow">Patents</span>
+          <h2 style="margin-bottom:20px">Intellectual property</h2>
+          <div class="card">
+            <h3>Method of Position Control for BLDC/PMSM and Stepper Motor Drives</h3>
+            <p>Developed at Texas Instruments, Bengaluru.</p>
+            <div class="tag-list"><span class="tag">Status: not yet submitted</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Master's thesis &middot; Jan 2024 &ndash; Aug 2025</span>
+        <h2>Design of DC-DC Resonant Converters for Server Applications</h2>
+        <p>Indian Institute of Science, Bengaluru</p>
+      </div>
+
+      <div class="feature reveal" style="margin-bottom:32px">
+        <div>
+          <h3>The idea</h3>
+          <p style="color:var(--muted);margin-top:10px">
+            Server power systems step 48&nbsp;V down to the low voltages that processors need. I proposed a two-stage
+            architecture: a variable-frequency <strong>LLC</strong> resonant converter regulates the voltage, and a
+            hard-switched <strong>multi-phase Buck/TLVR</strong> stage follows it. Because the LLC absorbs the
+            regulation job, the Buck stage sees a nearly constant input and can be simpler and more efficient.
+          </p>
+        </div>
+        <div class="metrics">
+          <div class="metric"><b>96%</b><span>Peak efficiency</span></div>
+          <div class="metric"><b>666-1333 kHz</b><span>Switching frequency</span></div>
+          <div class="metric"><b>12-120 W</b><span>Prototype power</span></div>
+          <div class="metric"><b>11</b><span>Operating modes validated</span></div>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="icon">&#128208;</div>
+          <h3>Analysis</h3>
+          <p>Started with first-harmonic approximation, then moved to exact time-domain modeling for accurate HBSRC and LLC design. Validated all 11 LLC operating modes in both CCM and DCM against simulation.</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon">&#128295;</div>
+          <h3>Hardware</h3>
+          <p>Designed Litz-wire magnetics and PCBs, then built and tested 48 V to 12 V HBSRC and LLC prototypes on the bench.</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon">&#129504;</div>
+          <h3>Control</h3>
+          <p>Developed a synchronous rectification algorithm based on the resonant capacitor, and a design methodology for high-efficiency resonant converters.</p>
+        </article>
+      </div>
+      <div class="tag-list">
+        <span class="tag">PLECS</span><span class="tag">Simplis &amp; MDM</span><span class="tag">MATLAB</span>
+        <span class="tag">Altium Designer</span><span class="tag">Xilinx Vivado</span><span class="tag">Inkscape</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Academic projects</span>
+        <h2>Power Electronics Laboratory, IISc</h2>
+      </div>
+      <div class="grid-2">
+        <article class="card reveal">
+          <div class="t-date">Aug &ndash; Oct 2023</div>
+          <h3 style="margin-top:6px">Buck &amp; Boost Converters</h3>
+          <p>Built a 15 V to 6 V Buck and a 10 V to 20 V Boost converter, each with at most 1% peak-to-peak output ripple.</p>
+          <ul>
+            <li>Designed a 200 &micro;H inductor and estimated switching losses to choose a heat sink.</li>
+            <li>Derived average and small-signal models of the Boost converter to design its closed loop.</li>
+            <li>Added a linear regulator as the Boost converter's input stage for stable operation.</li>
+          </ul>
+          <div class="tag-list"><span class="tag">PLECS</span><span class="tag">FEMM</span><span class="tag">MATLAB / Simulink</span></div>
+        </article>
+        <article class="card reveal">
+          <div class="t-date">Sep 2023</div>
+          <h3 style="margin-top:6px">Linear Power Supply</h3>
+          <p>Designed a 15 V to 10 V linear regulator using a Darlington pair.</p>
+          <ul>
+            <li>Added foldback current limiting so the supply protects itself during a short circuit.</li>
+          </ul>
+          <div class="tag-list"><span class="tag">PLECS</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <p>&copy; 2026 Sai Kumar Kesapuri. Bengaluru, India.</p>
+    <div class="footer-links">
+      <a href="about.html">About</a><a href="experience.html">Experience</a><a href="research.html">Research</a><a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
